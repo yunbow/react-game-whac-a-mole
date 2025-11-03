@@ -1,0 +1,36 @@
+.button {
+  background-color: var(--color-game-button-primary);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: var(--radius);
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.3s;
+}
+
+.button:hover {
+  background-color: var(--color-game-button-primary-hover);
+}
+
+.button:disabled {
+  background-color: var(--color-game-button-disabled);
+  cursor: not-allowed;
+}
+
+.primary {
+  background-color: var(--color-game-button-primary);
+}
+
+.primary:hover {
+  background-color: var(--color-game-button-primary-hover);
+}
+
+.secondary {
+  background-color: var(--color-game-button-secondary);
+}
+
+.secondary:hover {
+  background-color: var(--color-game-button-secondary-hover);
+}

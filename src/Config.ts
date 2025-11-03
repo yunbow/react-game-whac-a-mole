@@ -1,0 +1,6 @@
+export const GAME_CONFIG = {
+  GAME_TIME: 30,
+  MIN_SHOW_TIME: 500,
+  MAX_SHOW_TIME: 1500,
+  WHACK_ANIMATION_TIME: 500,
+} as const;
